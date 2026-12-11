@@ -1,0 +1,12 @@
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\bin\Debug\Students.mdf
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\bin\Debug\Students_log.ldf
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\bin\Debug\FinalProject.exe.config
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\bin\Debug\FinalProject.exe
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\bin\Debug\FinalProject.pdb
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.AssemblyReference.cache
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.Form1.resources
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.Properties.Resources.resources
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.GenerateResource.cache
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.CoreCompileInputs.cache
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.exe
+C:\Users\Brayd\source\repos\FinalProject\FinalProject\obj\Debug\FinalProject.pdb
